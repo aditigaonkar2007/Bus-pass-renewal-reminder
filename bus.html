@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Pass Renewal Reminder</title>
+    <link rel="stylesheet" href="bus.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <div class="bus-icon">🚌</div>
+            <div>
+                <h1>Bus Pass Renewal Reminder</h1>
+                <p>Manage your student bus pass renewal easily</p>
+            </div>
+        </header>
+
+        <!-- Form -->
+        <section class="card">
+            <h2>Add Bus Pass</h2>
+
+            <form id="passForm">
+
+                <div class="form-group">
+                    <label for="studentName">Student Name</label>
+                    <input
+                        type="text"
+                        id="studentName"
+                        placeholder="Enter student name"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="passNumber">Bus Pass Number</label>
+                    <input
+                        type="text"
+                        id="passNumber"
+                        placeholder="Enter pass number"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="route">Route / Bus Number</label>
+                    <input
+                        type="text"
+                        id="route"
+                        placeholder="Example: Route 25 / KA-01"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="renewalDate">Renewal Date</label>
+                    <input
+                        type="date"
+                        id="renewalDate"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="addBtn">
+                    + Add Bus Pass
+                </button>
+
+            </form>
+        </section>
+
+
+        <!-- Summary -->
+        <section class="summary">
+
+            <div class="summary-box">
+                <h3 id="totalPasses">0</h3>
+                <p>Total Passes</p>
+            </div>
+
+            <div class="summary-box warning">
+                <h3 id="upcomingPasses">0</h3>
+                <p>Renew Soon</p>
+            </div>
+
+            <div class="summary-box danger">
+                <h3 id="expiredPasses">0</h3>
+                <p>Expired</p>
+            </div>
+
+        </section>
+
+
+        <!-- Search -->
+        <section class="card">
+
+            <div class="list-header">
+                <h2>My Bus Passes</h2>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search student or pass number..."
+                >
+            </div>
+
+            <div id="passList"></div>
+
+            <p id="emptyMessage" class="empty-message">
+                No bus passes added yet.
+            </p>
+
+        </section>
+
+    </div>
+
+    <script src="bus.js"></script>
+
+</body>
+</html>
